@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Mis donaciones · Correo de Oportunidades</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Volver al inicio">
+      <span class="brand-mark">CO</span>
+      <span>Correo de <br/>Oportunidades</span>
+    </a>
+    <a class="topbar-about" href="sobre-nosotros.html">SOBRE NOSOTROS <span>↗</span></a>
+    <div class="topbar-note">La ropa circula. Las oportunidades se multiplican.</div>
+    <div class="topbar-actions">
+      <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú">
+        <span>MENÚ</span><i></i><i></i>
+      </button>
+      <a class="donations-nav-link is-current" href="mis-donaciones.html" aria-current="page">MIS DONACIONES <span>↗</span></a>
+      <a class="profile-link is-current" href="mis-donaciones.html" aria-label="Mis donaciones" aria-current="page" title="Mis donaciones">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="13" r="8"/><path d="M8 41v-4a16 16 0 0 1 32 0v4z"/></svg>
+      </a>
+    </div>
+  </header>
+  <section id="mis-donaciones" class="donation-tracking section-pad">
+      <div class="section-index">08 / SEGUÍ EL RECORRIDO</div>
+      <div class="tracking-hero">
+        <div>
+          <h2>TU ROPA SIGUE<br/><span>SU RECORRIDO.</span></h2>
+          <p>Ingresá a tu cuenta para descubrir dónde llegó tu donación.</p>
+        </div>
+        <span class="script-note">Cada prenda puede ser<br/>el comienzo de algo nuevo.</span>
+      </div>
+
+      <div class="account-layout" id="account-login-wrap">
+        <form class="account-form" id="account-login">
+          <span class="form-kicker">MIS DONACIONES / INGRESO</span>
+          <h3>ENTRÁ A TU CUENTA</h3>
+          <p>Usá el correo asociado a tu donación para ver sus novedades.</p>
+          <label>Correo electrónico<input type="email" name="email" autocomplete="email" placeholder="nombre@correo.com" required></label>
+          <label>Contraseña<input type="password" name="password" autocomplete="current-password" placeholder="Tu contraseña" required></label>
+          <button class="tracking-button" type="submit">INGRESAR <span>→</span></button>
+          <p class="account-message" id="account-message" role="status" aria-live="polite"></p>
+          <small class="prototype-note">Prototipo de navegación: el acceso todavía no valida usuarios reales.</small>
+        </form>
+        <aside class="account-aside">
+          <span class="account-symbol" aria-hidden="true">↗</span>
+          <b>UNA PRENDA.<br/>MUCHOS NUEVOS CAMINOS.</b>
+          <p>Entrá para registrar un envío, seguir el viaje de tus prendas y ver el impacto de lo que compartiste.</p>
+        </aside>
+      </div>
+
+      <div class="tracking-content" id="tracking-content" hidden>
+        <section class="donor-dashboard" aria-labelledby="welcome-title">
+          <div><span class="form-kicker">TU CUENTA / RESUMEN</span><h3 id="welcome-title">CADA ENVÍO<br/>ABRE UN CAMINO.</h3></div>
+          <div class="impact-stats" aria-label="Tu impacto"><article><strong id="shipment-count">0</strong><span>ENVÍOS REALIZADOS</span></article><article><strong id="people-count">0</strong><span>PERSONAS ACOMPAÑADAS</span></article></div>
+        </section>
+        <div class="action-choices" id="action-choices">
+          <button type="button" class="action-choice" data-view="send-view"><span>01 / COMPARTIR</span><strong>HACER UN ENVÍO <i>↗</i></strong><small>Registrá tus sobres y el buzón donde los dejaste.</small></button>
+          <button type="button" class="action-choice" data-view="orders-view"><span>02 / HISTORIAL</span><strong>VER MIS PEDIDOS <i>↗</i></strong><small>Buscá tus bolsas y consultá en qué estado están.</small></button>
+        </div>
+        <section class="workflow-panel" id="send-view" hidden>
+          <div class="workflow-heading"><div><span class="form-kicker">NUEVO ENVÍO / PASO 1</span><h3>¿CUÁNTOS SOBRES PREPARASTE?</h3></div><button type="button" class="text-button back-to-actions">← VOLVER</button></div>
+          <form id="shipment-form">
+            <label class="envelope-count-label" for="envelope-count">Cantidad de sobres<input id="envelope-count" name="envelope-count" type="number" min="1" max="20" value="1" required></label>
+            <div id="envelope-fields" class="envelope-fields"></div>
+            <p class="form-hint">Cada bolsa tiene un número de cuatro dígitos. Elegí el buzón donde dejaste cada sobre.</p>
+            <button class="tracking-button" type="submit">REGISTRAR MI ENVÍO <span>→</span></button>
+            <p class="workflow-message" id="shipment-message" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="workflow-panel orders-view" id="orders-view" hidden aria-labelledby="orders-title">
+          <div class="orders-heading"><div><span class="form-kicker">TU CUENTA / HISTORIAL</span><h3 id="orders-title">MIS PEDIDOS</h3></div><button type="button" class="text-button back-to-actions">← VOLVER</button></div>
+          <div class="orders-toolbar">
+            <label class="orders-search"><span class="sr-only">Buscar pedido</span><span aria-hidden="true">⌕</span><input id="orders-search" type="search" placeholder="Buscá por número de bolsa o tienda…" autocomplete="off"></label>
+            <label class="orders-select"><span class="sr-only">Filtrar por fecha</span><select id="orders-date"><option value="all">Fecha de envío</option><option value="30">Últimos 30 días</option><option value="90">Últimos 3 meses</option><option value="180">Últimos 6 meses</option><option value="year">Este año</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="custom">Rango personalizado</option></select></label>
+            <label class="orders-select"><span class="sr-only">Filtrar por estado</span><select id="orders-status"><option value="all">Filtro · Todos</option><option value="store">En tienda</option><option value="sorting">En clasificación</option><option value="pickup">Sin retirar</option></select></label>
+          </div>
+          <div class="orders-custom-range" id="orders-custom-range" hidden><label>Desde <input id="orders-from" type="date"></label><label>Hasta <input id="orders-to" type="date"></label></div>
+          <p class="orders-count" id="orders-count" aria-live="polite"></p>
+          <div class="orders-list" id="orders-list" aria-live="polite"></div>
+          <button type="button" class="orders-track-link" id="orders-track-link">SEGUIR UNA BOLSA CON SU NÚMERO <span>→</span></button>
+        </section>
+        <section class="workflow-panel" id="track-view" hidden>
+          <div class="workflow-heading"><div><span class="form-kicker">SEGUIMIENTO / BOLSA</span><h3>¿DÓNDE ESTÁ MI ENVÍO?</h3></div><button type="button" class="text-button back-to-actions">← VOLVER</button></div>
+          <form id="tracking-form" class="tracking-code-panel">
+            <label for="donation-code">INGRESÁ EL NÚMERO DE BOLSA</label>
+            <div class="tracking-search"><input id="donation-code" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="0000" autocomplete="off" aria-describedby="code-help" required><button type="submit" class="tracking-button">VER RECORRIDO <span>→</span></button></div>
+            <small id="code-help">Ingresá cualquier número de cuatro dígitos para explorar un caso de ejemplo.</small>
+            <p id="tracking-message" role="status" aria-live="polite"></p>
+          </form>
+          <div id="donation-result" class="garment-results" aria-live="polite"></div>
+        </section>
+        <button type="button" id="account-logout" class="text-button account-logout">CERRAR SESIÓN ↑</button>
+      </div>
+    </section>
+  <footer class="tracking-footer">
+    <div>LA ROPA CIRCULA. LAS OPORTUNIDADES SE MULTIPLICAN.</div>
+    <a href="index.html">CORREO DE OPORTUNIDADES / VOLVER AL INICIO ↗</a>
+  </footer>
+</main>
+<script src="mis-donaciones.js"></script>
+<script src="legibility.js"></script>
+
+</body>
+</html>

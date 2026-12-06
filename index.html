@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="es">
+
+<!-- CONFIGURACIÓN DEL DOCUMENTO -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f0e7">
+    <title>Correo de Oportunidades</title>
+    <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="titulos-corregidos.css">
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+<main>
+
+    <!-- ========================================= -->
+    <!-- BARRA SUPERIOR / NAVEGACIÓN -->
+    <!-- ========================================= -->
+
+    <header class="topbar">
+
+        <button class="brand" aria-label="Ir al inicio">
+            <span class="brand-mark">CO</span>
+            <span>Correo de <br/>Oportunidades</span>
+        </button>
+
+        <a class="topbar-about" href="sobre-nosotros.html">SOBRE NOSOTROS <span>↗</span></a>
+
+        <div class="topbar-note">
+            La ropa circula. Las oportunidades se multiplican.
+        </div>
+
+        <div class="topbar-actions">
+            <button class="menu-toggle" aria-expanded="false" aria-label="Abrir menú">
+                <span>MENÚ</span><i></i><i></i>
+            </button>
+            <a class="donations-nav-link" href="mis-donaciones.html">MIS DONACIONES <span>↗</span></a>
+            <a class="profile-link" href="mis-donaciones.html" aria-label="Mis donaciones" title="Mis donaciones">
+                <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="13" r="8"/><path d="M8 41v-4a16 16 0 0 1 32 0v4z"/></svg>
+            </a>
+        </div>
+
+    </header>
+
+
+    <!-- ========================================= -->
+    <!-- INICIO / PORTADA PRINCIPAL -->
+    <!-- ========================================= -->
+
+    <section id="inicio" class="hero">
+
+        <!-- Título y presentación -->
+        <div class="hero-title">
+            <span class="eyebrow">RED DE CIRCULACIÓN TEXTIL · CABA</span>
+
+            <h1>
+                CORREO DE<br/><em>Oportunidades</em>
+            </h1>
+
+            <p>
+                La ropa circula, las personas se conectan<br/>
+                y las oportunidades se multiplican.
+            </p>
+        </div>
+
+        <!-- Composición de la bolsa y las postales -->
+        <div class="mail-composition" id="mail-composition">
+            <img class="bag-layer bag-back" src="images/bolsa2.png" alt="" aria-hidden="true">
+
+            <button class="bag-trigger" type="button" aria-label="Abrir la bolsa de Correo de Oportunidades" aria-expanded="false" aria-controls="postcards">
+                <img src="images/bolsacerrada.png" alt="">
+                <span class="bag-pulse" aria-hidden="true"></span>
+                <span class="bag-instruction">TOCÁ PARA ABRIR</span>
+            </button>
+
+            <!-- Postales que asoman desde el interior de la bolsa -->
+            <div class="postcards" id="postcards">
+
+                <!-- Postal 1: donar ropa -->
+                <a class="postcard pc-one" href="index.html#mapa" aria-label="Mapa de oportunidades">
+                    <div class="placeholder has-image">
+                        <img src="images/donar.png" alt="Donar ropa: detalle de una prenda">
+                    </div>
+
+                    <span class="tape"></span><b>MAPA DE OPORTUNIDADES</b>
+                </a>
+
+                <!-- Postal 2: encontrar ropa -->
+                <a class="postcard pc-two" href="preguntas-frecuentes.html" aria-label="Preguntas frecuentes">
+                    <div class="placeholder has-image">
+                        <img src="images/encontrar.png" alt="Encontrar ropa en un punto de encuentro">
+                    </div>
+
+                    <span class="stamp">CABA<br/>RED 02</span>
+                    <b>PREGUNTAS FRECUENTES</b>
+                </a>
+
+                <!-- Postal 3: puntos móviles -->
+                <a class="postcard pc-three" href="sobre-nosotros.html" aria-label="Sobre nosotros">
+                    <div class="placeholder has-image">
+                        <img src="images/voluntarios.png" alt="Voluntarios que forman parte de la red">
+                    </div>
+
+                    <b>SOBRE NOSOTROS</b>
+                </a>
+
+                <!-- Postal 4: historias -->
+                <a class="postcard pc-four" href="index.html#voluntariado" aria-label="Red de voluntarios">
+                    <div class="placeholder has-image">
+                        <img src="images/historias.png" alt="Personas que integran la red de voluntarios">
+                    </div>
+
+                    <b>RED DE VOLUNTARIOS</b>
+                </a>
+
+            </div>
+
+            <img class="bag-layer bag-front" src="images/bolsa1.png" alt="Bolsa de Correo de Oportunidades">
+
+        </div>
+
+        <!-- Texto lateral y botón para descubrir -->
+        <div class="hero-side-note">
+            Una prenda puede<br/>
+            ser el comienzo<br/>
+            <b>de algo nuevo.</b>
+        </div>
+
+        <button class="scroll-cue">
+            DESCUBRIR LA RED <span>↓</span>
+        </button>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 01 / QUIÉNES SOMOS -->
+    <!-- ========================================= -->
+
+    <section id="quienes" class="about section-pad">
+
+        <div class="section-index">
+            01 / QUIÉNES SOMOS
+        </div>
+
+        <div class="about-grid">
+
+            <!-- Título de la sección -->
+            <div class="about-heading">
+                <span class="script-note">La red empieza acá</span>
+
+                <h2>
+                    NO JUNTAMOS<br/>
+                    ROPA.<br/>
+                    <span>CONECTAMOS</span>
+                    <br/>
+                    PERSONAS.
+                </h2>
+            </div>
+
+            <!-- Texto explicativo -->
+            <div class="about-copy">
+
+                <p class="lead">
+                    Correo de Oportunidades es una red que facilita que la ropa usada en buen estado siga circulando.
+                </p>
+
+                <p>
+                    Conectamos a quienes tienen prendas para compartir con quienes necesitan acceder a ellas, de forma cercana, simple y respetuosa.
+                </p>
+
+                <p>
+                    No hablamos de caridad. Hablamos de <strong>elegir, compartir y volver a empezar.</strong>
+                </p>
+
+                <a class="co-more" href="sobre-nosotros.html">SABER MÁS <span>↗</span></a>
+                <div class="mini-label">
+                    DESDE CABA / HACIA TODA LA RED
+                </div>
+
+            </div>
+
+            <!-- Imagen y elementos gráficos -->
+            <div class="about-visual">
+
+                <div class="placeholder has-image">
+                    <img src="images/voluntarios2.png" alt="Manos y encuentro entre voluntarios">
+                </div>
+
+                <span class="round-stamp">
+                    EN<br/>CIRCULACIÓN<br/>2025
+                </span>
+
+            
+                    <path d="M2 31C15 2 25 42 40 20S67 8 88 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                    <circle cx="3" cy="31" r="2.5" fill="currentColor"></circle>
+                    <circle cx="88" cy="24" r="2.5" fill="currentColor"></circle>
+                </svg>
+
+            </div>
+
+        </div>
+
+        <!-- Franja de conceptos -->
+        <div class="manifesto-strip" aria-label="Compartir, elegir, circular, multiplicar">
+            <div class="manifesto-track" aria-hidden="true">
+                <span>COMPARTIR</span><i>✳</i><span>ELEGIR</span><i>✳</i><span>CIRCULAR</span><i>✳</i><span>MULTIPLICAR</span><i>✳</i>
+                <span>COMPARTIR</span><i>✳</i><span>ELEGIR</span><i>✳</i><span>CIRCULAR</span><i>✳</i><span>MULTIPLICAR</span><i>✳</i>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 02 / MAPA Y PUNTOS DE LA RED -->
+    <!-- ========================================= -->
+
+    <section id="mapa" class="map-section section-pad">
+
+        <div class="section-index light">
+            02 / ENCONTRÁ TU PUNTO
+        </div>
+
+        <!-- Encabezado del mapa -->
+        <div class="map-header">
+
+            <div>
+                <span class="script-note lime">Estamos cerca</span>
+
+                <h2>
+                    UNA MISMA RED.<br/>
+                    <span>MUCHOS PUNTOS.</span>
+                </h2>
+            </div>
+
+            <p>
+                Elegí qué necesitás y explorá los puntos disponibles en la Ciudad de Buenos Aires.
+            </p>
+
+        </div>
+
+        <!-- Filtros del mapa -->
+        <div class="filter-bar" role="group" aria-label="Filtrar puntos del mapa">
+
+            <button class="active">
+                <i class="dot donar"></i>
+                <span>
+                    <b>Buzones</b>
+                    <small>Puntos de donación</small>
+                </span>
+                <strong>↗</strong>
+            </button>
+
+            <button class="">
+                <i class="dot encontrar"></i>
+                <span>
+                    <b>Puntos fijos</b>
+                    <small>Roperos de la red</small>
+                </span>
+                <strong>↗</strong>
+            </button>
+
+            <button class="">
+                <i class="dot movil"></i>
+                <span>
+                    <b>Puntos móviles</b>
+                    <small>Próximos Lugares</small>
+                </span>
+                <strong>↗</strong>
+            </button>
+
+        </div>
+
+        <form class="map-neighborhood-control" id="map-neighborhood-form" role="search">
+          <label for="map-neighborhood">¿En qué zona?<small>Escribí tu barrio y elegí una sugerencia.</small></label>
+          <div class="map-neighborhood-fields">
+            <div class="map-neighborhood-input-wrap">
+              <input id="map-neighborhood" name="neighborhood" placeholder="Provincia, barrio o dirección" autocomplete="off" aria-autocomplete="list" aria-controls="map-neighborhood-suggestions" aria-expanded="false">
+              <div class="map-neighborhood-suggestions" id="map-neighborhood-suggestions" role="listbox" aria-label="Sugerencias de barrios" hidden></div>
+            </div>
+            <button type="submit">Ver puntos cercanos <span>→</span></button>
+            <button type="button" class="map-show-all" id="map-show-all" hidden>Mostrar todos</button>
+          </div>
+          <p id="map-neighborhood-status" role="status" aria-live="polite"></p>
+        </form>
+
+<!-- LEYENDA Y FILTROS DE BUZONES -->
+
+<div id="leyenda-buzones" class="leyenda-buzones">
+
+  <div class="leyenda-colores">
+
+    <span>
+      <i class="color-buzon azul"></i>
+     PUNTOS FIJOS
+    </span>
+
+    <span>
+      <i class="color-buzon rojo"></i>
+    EVENTOS EN PLAZAS
+    </span>
+
+  </div>
+
+  <div class="filtros-buzones">
+
+    <button type="button" class="seleccionado"
+            data-buzon="todos" aria-pressed="true">
+      TODOS
+    </button>
+
+    <button type="button" data-buzon="super">
+      CENCOSUD
+    </button>
+
+    <button type="button" data-buzon="servicio">
+      YPF 
+    </button>
+
+    <button type="button" data-buzon="subte">
+      SUBTES
+    </button>
+
+    <button type="button" data-buzon="plaza">
+      PLAZAS
+    </button>
+
+  </div>
+
+  <p id="carga-buzones" role="status"
+     aria-live="polite"></p>
+
+</div>
+
+        <!-- Mapa y panel lateral -->
+        <div class="map-layout">
+
+            <!-- Área visual del mapa -->
+          <div class="map-canvas">
+  <div id="mapa-real" aria-label="Mapa interactivo de la Ciudad de Buenos Aires"></div>
+
+  <div class="map-compass" aria-hidden="true">
+    N<br /><span>↑</span>
+  </div>
+</div>
+
+            <!-- Información lateral del mapa -->
+            <aside class="map-aside">
+
+                <div class="route-number">
+                    01
+                </div>
+
+                <p>Mostrando</p>
+
+                <h3>
+                    PUNTOS PARA DONAR
+                </h3>
+
+                <div class="result-count">
+                    3 <span>resultados<br/>de ejemplo</span>
+                </div>
+
+                <p class="map-tip">
+                    Usá +/− o la rueda para acercarte. Tocá un punto para ver dirección, días y horarios.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 03 / CÓMO DONAR -->
+    <!-- ========================================= -->
+
+    <section id="donar" class="donate section-pad">
+
+        <div class="section-index">
+            03 / CÓMO DONAR
+        </div>
+
+        <!-- Encabezado -->
+        <div class="donate-heading">
+
+            <h2>
+                ANTES DE<br/>
+                <span>COMPARTIR</span>
+            </h2>
+
+            <p>
+                Preparar bien cada prenda es el primer gesto para que alguien pueda elegirla y disfrutarla.
+            </p>
+
+            
+
+        </div>
+
+        <!-- Pasos para preparar la ropa -->
+        <div class="steps-grid">
+
+            <article class="step-card step-1">
+                <span class="step-no">01</span>
+
+                <div class="step-icon">
+                    <img src="images/limpia.png" alt="Prenda limpia">
+                </div>
+
+                <h3>Limpia</h3>
+                <p>Lavá las prendas antes de acercarlas.</p>
+            </article>
+
+            <article class="step-card step-2">
+                <span class="step-no">02</span>
+
+                <div class="step-icon">
+                    <img src="images/seca.png" alt="Prenda seca">
+                </div>
+
+                <h3>Seca</h3>
+                <p>Asegurate de que no tengan humedad.</p>
+            </article>
+
+            <article class="step-card step-3">
+                <span class="step-no">03</span>
+
+                <div class="step-icon">
+                    <img src="images/doblada.png" alt="Prenda doblada">
+                </div>
+
+                <h3>Doblada</h3>
+                <p>Entregalas ordenadas y listas para circular.</p>
+            </article>
+
+            <article class="step-card step-4">
+                <span class="step-no">04</span>
+
+                <div class="step-icon">
+                    <img src="images/separada.png" alt="Prendas separadas">
+                </div>
+
+                <h3>Separada</h3>
+                <p>Agrupá las prendas por tipo y talle.</p>
+            </article>
+
+            <article class="step-card step-5">
+                <span class="step-no">05</span>
+
+                <div class="step-icon">
+                    <img src="images/enpares.png" alt="Calzado en pares">
+                </div>
+
+                <h3>En pares</h3>
+                <p>Uní cada par de zapatos o zapatillas.</p>
+            </article>
+
+            <article class="step-card step-6">
+                <span class="step-no">06</span>
+
+                <div class="step-icon">
+                    <img src="images/buenestado.png" alt="Prenda en buen estado">
+                </div>
+
+                <h3>Buen estado</h3>
+                <p>Doná sólo aquello que volverías a usar.</p>
+            </article>
+
+        </div>
+
+        <!-- Regla final -->
+        <div class="donate-rule">
+            <b>UNA REGLA FÁCIL:</b> si se la darías a alguien que querés, está lista para circular.
+
+           
+                <path d="M2 31C15 2 25 42 40 20S67 8 88 24" fill="none" stroke="#0C0D10" stroke-width="2" stroke-linecap="round"></path>
+                <circle cx="3" cy="31" r="2.5" fill="currentColor"></circle>
+                <circle cx="88" cy="24" r="2.5" fill="currentColor"></circle>
+            </svg>
+        </div>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 04 / NECESIDADES DE ROPA -->
+    <!-- ========================================= -->
+
+    <section id="necesidades" class="needs section-pad">
+
+        <div class="section-index">
+            04 / AHORA NECESITAMOS
+        </div>
+
+        <div class="needs-header">
+
+            <h2>
+                PRENDAS QUE<br/>
+                <span>HACEN FALTA</span>
+            </h2>
+
+            <p>
+                Esta selección cambia según la estación y las necesidades de cada punto. Hoy, buscamos especialmente:
+            </p>
+
+        </div>
+
+        <!-- Catálogo de prendas necesarias -->
+        <div class="catalog">
+
+            <!-- Categoría 1 -->
+            <article class="catalog-card pink">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 01">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 01</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 01</small>
+                    <h3>Abrigos y camperas</h3>
+                    <p>Prioridad alta</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+            <!-- Categoría 2 -->
+            <article class="catalog-card violet">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 02">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 02</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 02</small>
+                    <h3>Buzos y sweaters</h3>
+                    <p>Todos los talles</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+            <!-- Categoría 3 -->
+            <article class="catalog-card blue">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 03">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 03</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 03</small>
+                    <h3>Zapatillas y zapatos</h3>
+                    <p>En pares y limpios</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+            <!-- Categoría 4 -->
+            <article class="catalog-card lime">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 04">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 04</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 04</small>
+                    <h3>Ropa de trabajo</h3>
+                    <p>Prendas resistentes</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+            <!-- Categoría 5 -->
+            <article class="catalog-card silver">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 05">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 05</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 05</small>
+                    <h3>Pantalones y jeans</h3>
+                    <p>Adultos e infancias</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+            <!-- Categoría 6 -->
+            <article class="catalog-card pink">
+                <div class="placeholder " aria-label="Espacio para imagen: PRENDA 06">
+                    <div class="placeholder-grid"></div>
+                    <span>PRENDA 06</span><b>IMAGEN</b>
+                </div>
+
+                <div class="catalog-meta">
+                    <small>DO / CAT. 06</small>
+                    <h3>Prendas básicas</h3>
+                    <p>Remeras y calzas</p>
+                </div>
+
+                <span class="catalog-arrow">↗</span>
+            </article>
+
+        </div>
+
+        <button class="text-button">
+            VER DÓNDE DONAR <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 05 / VOLUNTARIADO -->
+    <!-- ========================================= -->
+
+    <section id="voluntariado" class="volunteer section-pad">
+
+        <!-- Presentación del voluntariado -->
+        <div class="volunteer-intro">
+
+            <div class="section-index light">
+                05 / SUMATE A LA RED
+            </div>
+
+            <span class="script-note lime">Tu tiempo también circula</span>
+
+            <h2>
+                HAY MUCHAS<br/>
+                FORMAS DE<br/>
+                <span>HACER RED.</span>
+            </h2>
+
+            <p>
+                Podés ayudarnos a clasificar prendas, acompañar puntos móviles, comunicar historias o acercar nuevas alianzas.
+            </p>
+
+            <div class="volunteer-ticket">
+                <b>DANDO OPORTUNIDADES</b>
+                <span>Pase de voluntariado</span>
+                <small>VÁLIDO PARA CAMBIAR EL MUNDO CERCANO</small>
+            </div>
+
+        </div>
+
+        <!-- Formulario para sumarse -->
+        <form class="volunteer-form">
+
+            <div class="form-title">
+                <span>FORMULARIO / 01</span>
+                <b>CONTANOS SOBRE VOS</b>
+            </div>
+
+            <label>
+                Nombre y apellido
+                <input required="" placeholder="Escribí tu nombre" name="name"/>
+            </label>
+
+            <!-- Datos de contacto -->
+            <div class="form-row">
+
+                <label>
+                    Correo electrónico
+                    <input required="" type="email" placeholder="nombre@correo.com" name="email"/>
+                </label>
+
+                <label>
+                    Teléfono
+                    <input required="" type="tel" placeholder="+54 11..." name="phone"/>
+                </label>
+
+            </div>
+
+            <!-- Disponibilidad -->
+            <label>
+                Disponibilidad
+
+                <select required="" name="availability">
+                    <option value="" disabled="" selected="">Elegí una opción</option>
+                    <option>Una vez por semana</option>
+                    <option>Fines de semana</option>
+                    <option>Acciones puntuales</option>
+                    <option>Modalidad remota</option>
+                </select>
+            </label>
+
+            <!-- Mensaje -->
+            <label>
+                ¿Cómo te gustaría colaborar?
+
+                <textarea required="" name="message" placeholder="Contanos qué te interesa, qué sabés hacer o qué te gustaría aprender..."></textarea>
+            </label>
+
+            <!-- Botón de envío -->
+            <button class="submit-button" type="submit">
+                <span>QUIERO SUMARME</span>
+                <b>→</b>
+            </button>
+
+            <small class="privacy">
+                Al enviar aceptás que usemos estos datos únicamente para contactarte.
+            </small>
+
+        </form>
+
+    </section>
+
+    
+
+
+
+    <!-- ========================================= -->
+    <!-- SECCIÓN 06 / HISTORIAS Y NOTICIAS -->
+    <!-- ========================================= -->
+
+    <section id="historias" class="stories section-pad">
+      <div class="stories-pin">
+
+        <div class="section-index">
+            06 / HISTORIAS Y NOTICIAS
+        </div>
+
+        <!-- Encabezado -->
+        <div class="stories-header">
+
+            <h2>
+                TODO LO QUE<br/>
+                <span>UNA PRENDA CONECTA</span>
+            </h2>
+
+            <p>
+                Voces, recorridos e ideas que forman parte de esta red.
+            </p>
+
+        </div>
+<div class="stories-impact-layout">
+
+<div class="stories-collage stories-gallery" aria-label="Carrusel de historias. Usá las flechas, desplazate o arrastrá para cambiar de historia.">
+  <div class="stories-track">
+
+    <article class="story-card" style="--i: 0" tabindex="0" aria-label="Historia de Brisa. Tocá para ver la información.">
+      <div class="story-card-inner">
+        <div class="story-face story-front">
+          <img src="images/historia1.png" alt="Dos jóvenes en un espacio de ropa">
+          <span class="story-photo-label">HISTORIA 01</span>
+          <div class="story-preview"><h3>Brisa — 16 años y un solo par de zapatillas</h3><p>“No me gusta faltar a la escuela”: cuando llueve, va descalza para cuidar sus únicas zapatillas.</p><button class="story-more" type="button">MÁS... ↗</button></div>
+        </div>
+        <div class="story-face story-back">
+          <small>HISTORIA 01</small>
+          <h3>Brisa — 16 años y un solo par de zapatillas</h3>
+          <p>“No me gusta faltar a la escuela”: cuando llueve, va descalza para cuidar las únicas zapatillas que tiene.</p>
+          <span class="story-turn-hint">TOCÁ PARA VOLVER ↻</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card" style="--i: 1" tabindex="0" aria-label="Historia de Michelle Ríos. Tocá para ver la información.">
+      <div class="story-card-inner">
+        <div class="story-face story-front">
+          <img src="images/historia2.png" alt="Joven mostrando una prenda">
+          <span class="story-photo-label">HISTORIA 02</span>
+          <div class="story-preview"><h3>Michelle Ríos</h3><p>Una historia sobre la ropa, las diferencias y cómo las miradas de los demás pueden afectar a quienes la reciben.</p><button class="story-more" type="button">MÁS... ↗</button></div>
+        </div>
+        <div class="story-face story-back">
+          <small>HISTORIA 02</small>
+          <h3>Michelle Ríos</h3>
+          <p>Una historia sobre la ropa, las diferencias y cómo las miradas de los demás pueden afectar a quienes la reciben.</p>
+          <span class="story-turn-hint">TOCÁ PARA VOLVER ↻</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card" style="--i: 2" tabindex="0" aria-label="Noticia sobre calzado. Tocá para ver la información.">
+      <div class="story-card-inner">
+        <div class="story-face story-front">
+          <img src="images/noticia1.png" alt="Calzado disponible para compartir">
+          <span class="story-photo-label">CONVERSACIONES</span>
+          <div class="story-preview"><h3>Vestirse también es elegir</h3><p>Por qué acceder a ropa en buen estado fortalece la autonomía.</p><button class="story-more" type="button">MÁS... ↗</button></div>
+        </div>
+        <div class="story-face story-back">
+          <small>CONVERSACIONES</small>
+          <h3>Vestirse también es elegir</h3>
+          <p>Por qué acceder a ropa en buen estado fortalece la autonomía.</p>
+          <span class="story-turn-hint">TOCÁ PARA VOLVER ↻</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story-card" style="--i: 3" tabindex="0" aria-label="Noticia sobre circulación de ropa. Tocá para ver la información.">
+      <div class="story-card-inner">
+        <div class="story-face story-front">
+          <img src="images/noticia2.png" alt="Una persona eligiendo ropa">
+          <span class="story-photo-label">DATOS</span>
+          <div class="story-preview"><h3>Menos descarte, más circulación</h3><p>Ideas simples para extender la vida útil de lo que usamos.</p><button class="story-more" type="button">MÁS... ↗</button></div>
+        </div>
+        <div class="story-face story-back">
+          <small>DATOS</small>
+          <h3>Menos descarte, más circulación</h3>
+          <p>Ideas simples para extender la vida útil de lo que usamos.</p>
+          <span class="story-turn-hint">TOCÁ PARA VOLVER ↻</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <p class="gallery-hint">SCROLLEÁ PARA AVANZAR · TOCÁ «MÁS...» PARA LEER LA HISTORIA COMPLETA</p>
+</div>
+<div class="stories-carousel-controls" aria-label="Controles del carrusel">
+  <button class="stories-arrow stories-prev" type="button" aria-label="Historia anterior">←</button>
+  <div class="stories-dots" role="group" aria-label="Elegir una historia"></div>
+  <button class="stories-arrow stories-next" type="button" aria-label="Historia siguiente">→</button>
+</div>
+<div class="stories-progress" aria-hidden="true"><span></span></div>
+</div>
+      </div>
+        
+    </section>
+
+<!-- ========================================= -->
+<!-- COLABORAN CON NOSOTROS -->
+<!-- ========================================= -->
+
+<section id="impacto" class="co-impact" aria-labelledby="impact-title">
+  <h2 id="impact-title">Nuestro impacto</h2>
+  <div class="co-stat-grid">
+    <article><div class="co-stat-icon"><img src="images/recibido.png" alt=""></div><strong class="impact-count" data-target="1240" data-suffix="+">1.240+</strong><p>Paquetes recibidos</p></article>
+    <article><div class="co-stat-icon"><img src="images/corazon.png" alt=""></div><strong class="impact-count" data-target="860" data-suffix="+">860+</strong><p>Oportunidades entregadas</p></article>
+    <article><div class="co-stat-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M22 12 8 20l7 14 8-5v24h26V29l8 5 7-14-15-8-8 7H30z" fill="var(--blue)" stroke="var(--black)" stroke-width="2"/></svg></div><strong>↻</strong><p>Prendas y bolsas en circulación</p></article>
+    <article><div class="co-stat-icon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="22" cy="20" r="10" fill="var(--pink)"/><circle cx="43" cy="20" r="10" fill="var(--blue)"/><path d="M6 53V43a16 16 0 0 1 32 0v10z" fill="var(--pink)"/><path d="M27 53V43a16 16 0 0 1 32 0v10z" fill="var(--blue)"/></svg></div><strong>7</strong><p>Organizaciones colaboradoras</p></article>
+  </div>
+</section>
+<section class="footer-colaboradores co-partners" aria-labelledby="titulo-colaboradores">
+  <h2 id="titulo-colaboradores">Nuestros colaboradores</h2>
+  <div class="colaboradores-logos">
+
+    <div class="colaborador-card">
+      <img src="images/Logo_Supermercado_Coto.svg.webp"
+           alt="Coto" loading="lazy">
+    </div>
+
+    <div class="colaborador-card">
+      <img src="images/Ypf_logo.png"
+           alt="YPF" loading="lazy">
+    </div>
+
+    <div class="colaborador-card">
+      <img src="images/Subte-logo.svg.webp"
+           alt="Subte Buenos Aires" loading="lazy">
+    </div>
+
+    <div class="colaborador-card colaborador-fui">
+      <img src="images/fuicartel.jpeg"
+           alt="Fui Cartel" loading="lazy">
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- ========================================= -->
+    <!-- PIE DE PÁGINA / FOOTER -->
+    <!-- ========================================= -->
+    <footer>
+
+        <div class="footer-top">
+
+            <!-- Identidad -->
+            <div class="footer-brand">
+                <span class="brand-mark">CO</span>
+                <h2>
+                    CORREO DE<br/>OPORTUNIDADES
+                </h2>
+            </div>
+
+            <!-- Frase del proyecto -->
+            <p>
+                La ropa circula.<br/>
+                Las personas se conectan.<br/>
+                <b>Las oportunidades se multiplican.</b>
+            </p>
+
+            <!-- Navegación -->
+            <nav>
+                <b>RECORRÉ LA WEB</b>
+                <button>Quiénes somos</button>
+                <button>Encontrá tu punto</button>
+                <button>Cómo donar</button>
+                <button>Sumate</button>
+            </nav>
+
+            <!-- Contacto y redes -->
+            <div class="footer-contact">
+
+                <b>CONTACTO</b>
+
+                <a href="mailto:hola@dandooportunidades.org">
+                    hola@dandooportunidades.org
+                </a>
+
+                <span>Buenos Aires, Argentina</span>
+
+                <div>
+                    <a href="#instagram">INSTAGRAM</a>
+                    <a href="#linkedin">LINKEDIN</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- Información final -->
+        <div class="footer-bottom">
+            <span>© 2025 CORREO DE OPORTUNIDADES</span>
+            <span>PROYECTO DE TESIS · PROTOTIPO CONCEPTUAL</span>
+            <button>VOLVER ARRIBA ↑</button>
+        </div>
+
+    </footer>
+
+</main>
+
+<!-- CONEXIÓN CON EL ARCHIVO JAVASCRIPT -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script src="legibility.js"></script>
+
+</body>
+</html>
+
+
+
+
+
